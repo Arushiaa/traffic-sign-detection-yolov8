@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+*.zip
+data/
+runs/
+tsdd_subset/
+tsdd_preview/
+.DS_Store
